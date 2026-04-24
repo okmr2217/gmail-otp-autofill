@@ -1,0 +1,6 @@
+# OAuth2 client_id を含むため公開しない
+manifest.json
+
+# Windows システムファイル
+desktop.ini
+Thumbs.db
